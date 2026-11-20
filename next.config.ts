@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   async rewrites() {
-    const pages = ["certifications", "team", "projects/industrial", "projects/residential", "projects/commercial", "projects/infrastructure"];
+    const pages = ["certifications", "contact", "team", "projects/industrial", "projects/residential", "projects/commercial", "projects/infrastructure"];
     return {
       beforeFiles: [
         { source: "/", destination: "/index.html" },

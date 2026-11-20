@@ -10,13 +10,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Laika Engineers and Contractors — Construction since 2015</title>
-<meta name="description" content="Laika Engineers and Contractors started in 2015 and builds across the commercial, industrial, residential, educational and infrastructure sectors.">
+<meta name="description" content="Laika Engineers and Contractors started in 2015 with a strong foundation of faith, superior construction techniques and commitments across commercial, industrial, residential, educational, and infrastructure sectors.">
 <meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Laika Engineers and Contractors — Construction since 2015">
-<meta property="og:description" content="Laika Engineers and Contractors started in 2015 and builds across the commercial, industrial, residential, educational and infrastructure sectors.">
+<meta property="og:description" content="Laika Engineers and Contractors started in 2015 with a strong foundation of faith, superior construction techniques and commitments across commercial, industrial, residential, educational, and infrastructure sectors.">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%2314451f'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23ffffff'%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%2064%2064'%3E%3Crect%20width%3D'64'%20height%3D'64'%20rx%3D'14'%20fill%3D'%2314451f'%2F%3E%3Ctext%20x%3D'32'%20y%3D'45'%20font-family%3D'Arial%2CHelvetica%2Csans-serif'%20font-size%3D'38'%20font-weight%3D'700'%20text-anchor%3D'middle'%20fill%3D'%23ffffff'%3EL%3C%2Ftext%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/hostgrotesk/v5/co3BmWBnlCJ3U42vbbfdwMjZpFjm.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css">
@@ -49,7 +49,7 @@
   #opening .wall__level::before { left: 0; }
   #opening .wall__level::after { right: 0; }
   #opening .opening__second { position: relative; z-index: 1; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end; padding: 96px var(--space-1) var(--space-1); }
-  #opening .opening__panel { display: grid; gap: 20px; max-width: 540px; padding: clamp(22px, 3vw, 34px); background: var(--color-1); }
+  #opening .opening__panel { display: grid; gap: 20px; max-width: 580px; padding: clamp(22px, 3vw, 34px); background: var(--color-1); }
   #opening .opening__statement { font-size: clamp(30px, 3.4vw, 46px); }
   #opening .opening__facts { display: grid; }
   #opening .opening__facts li { padding: 9px 0; border-top: 1px solid var(--color-4); }
@@ -133,6 +133,10 @@
 }
 
 @layer sections {
+  #about { padding: var(--space-2) var(--space-1); row-gap: 40px; }
+  #about h2 { grid-column: 1 / 5; }
+  #about .about__body { grid-column: 5 / 13; display: grid; gap: 28px; max-width: 44em; }
+  @media (max-width: 800px) { #about h2, #about .about__body { grid-column: 1 / -1; } }
   #projects { padding: var(--space-2) var(--space-1); }
   #projects .projects__head { row-gap: 24px; margin-bottom: 56px; }
   #projects .projects__head h2 { grid-column: 1 / 8; }
@@ -152,7 +156,7 @@
 #opening .wall__block--c i { background: #9c3a25; }
 #opening .wall__block--d i { background: #d1694a; }
 #opening .wall__block--e i { background: #823020; }
-#promise .promise__list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (min-width: 801px) { #promise .promise__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 #promise .promise__list p { max-width: 30em; }
 </style>
 </head>
@@ -169,7 +173,7 @@
       </div>
     </div>
     <nav class="nav__end" aria-label="Main">
-      <a class="m-link nav__cta" href="#projects">Projects</a>
+      <a class="m-link nav__cta" href="/contact">Contact</a>
       <button class="m-btn-2 nav__index" type="button" aria-expanded="false" aria-controls="index"><span class="m-btn-2__label">Index</span></button>
     </nav>
   </div>
@@ -180,25 +184,29 @@
     </div>
     <ol class="index__list">
       <li><a href="#opening"><span class="index__num m-text-8">01</span><span class="m-text-3">Practice</span></a></li>
-      <li><a href="#services"><span class="index__num m-text-8">02</span><span class="m-text-3">Services</span></a></li>
-      <li><a href="#promise"><span class="index__num m-text-8">03</span><span class="m-text-3">Promise</span></a></li>
-      <li><a href="#projects"><span class="index__num m-text-8">04</span><span class="m-text-3">Projects</span></a></li>
-      <li><a href="/certifications"><span class="index__num m-text-8">05</span><span class="m-text-3">Certifications</span></a></li>
-      <li><a href="/team"><span class="index__num m-text-8">06</span><span class="m-text-3">Team</span></a></li>
-      <li><a href="/projects/industrial"><span class="index__num m-text-8">07</span><span class="m-text-3">Industrial</span></a></li>
-      <li><a href="/projects/residential"><span class="index__num m-text-8">08</span><span class="m-text-3">Residential</span></a></li>
-      <li><a href="/projects/commercial"><span class="index__num m-text-8">09</span><span class="m-text-3">Commercial</span></a></li>
-      <li><a href="/projects/infrastructure"><span class="index__num m-text-8">10</span><span class="m-text-3">Infrastructure</span></a></li>
+      <li><a href="#about"><span class="index__num m-text-8">02</span><span class="m-text-3">About the company</span></a></li>
+      <li><a href="#services"><span class="index__num m-text-8">03</span><span class="m-text-3">Services</span></a></li>
+      <li><a href="#features"><span class="index__num m-text-8">04</span><span class="m-text-3">Features</span></a></li>
+      <li><a href="#promise"><span class="index__num m-text-8">05</span><span class="m-text-3">Promise</span></a></li>
+      <li><a href="#clients"><span class="index__num m-text-8">06</span><span class="m-text-3">Clients</span></a></li>
+      <li><a href="#projects"><span class="index__num m-text-8">07</span><span class="m-text-3">Projects</span></a></li>
+      <li><a href="/certifications"><span class="index__num m-text-8">08</span><span class="m-text-3">Certifications</span></a></li>
+      <li><a href="/team"><span class="index__num m-text-8">09</span><span class="m-text-3">Team</span></a></li>
+      <li><a href="/projects/industrial"><span class="index__num m-text-8">10</span><span class="m-text-3">Industrial</span></a></li>
+      <li><a href="/projects/residential"><span class="index__num m-text-8">11</span><span class="m-text-3">Residential</span></a></li>
+      <li><a href="/projects/commercial"><span class="index__num m-text-8">12</span><span class="m-text-3">Commercial</span></a></li>
+      <li><a href="/projects/infrastructure"><span class="index__num m-text-8">13</span><span class="m-text-3">Infrastructure</span></a></li>
+      <li><a href="/contact"><span class="index__num m-text-8">14</span><span class="m-text-3">Contact</span></a></li>
     </ol>
     <p class="index__foot m-text-8">( Laika Engineers and Contractors ) · Since 2015</p>
   </div>
 </header>
 
 <main id="main">
-<!-- opening: first screen: headline, lead, two buttons and a wall of grey blocks; second screen: photo with a statement panel and three facts (animation: scene:opening) -->
+<!-- opening: first screen: headline, lead, two buttons and a wall of blocks; second screen: photo with a statement panel and facts (animation: scene:opening) -->
 <section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
   <div class="opening__room">
-    <img src="/img/warehouse-3.jpg" width="1280" height="591" alt="Inside an Laika-built warehouse: steel frame, red fire-fighting pipes and stacked pallets" fetchpriority="high">
+    <img src="/img/warehouse-3.jpg" width="1280" height="591" alt="Inside a warehouse built by Laika Engineers and Contractors" fetchpriority="high">
   </div>
   <div class="opening__first">
     <div class="opening__ground" aria-hidden="true"></div>
@@ -225,53 +233,120 @@
   <div class="opening__second">
     <div class="opening__panel">
       <h2 class="m-text-3 opening__statement">Constructing structures with innovation.</h2>
-      <p class="m-text"><span class="chapter m-text-8"><span class="chapter__num">01</span><span class="chapter__label">( Practice )</span></span>Laika Engineers and Contractors started in 2015 with a strong foundation of faith, superior construction techniques and commitment. We have been delivering excellence in construction ever since.</p>
+      <p class="m-text"><span class="chapter m-text-8"><span class="chapter__num">01</span><span class="chapter__label">( Practice )</span></span>Laika Engineers and Contractors started in 2015 with a strong foundation of faith, superior construction techniques and commitment. We are assisting a variety of construction activities by applying high-tech solutions & machinery which meets the demands of various industrial, commercial & individual establishments.</p>
       <ul class="opening__facts m-text-8">
-        <li>Started in 2015</li>
-        <li>Commercial, industrial, residential, educational and infrastructure sectors</li>
-        <li>End-to-end construction solutions</li>
+        <li>2015 · Year of Establishment</li>
+        <li>30+ · Projects Completed</li>
+        <li>15+ · Professional Employees</li>
+        <li>02 · Business Partners</li>
+        <li>Commercial, Industrial, Residential, Educational & Infrastructure</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- services: the five sectors beside a sticky photo frame (animation: scene:services-index) -->
+<!-- about: the company story, in the client's own words -->
+<section id="about" class="l-grid" data-8b-section="about" aria-labelledby="about-title">
+  <h2 id="about-title" class="m-text-3" data-8b-motion="rise">About the company</h2>
+  <div class="about__body">
+    <p class="m-text-8" data-8b-motion="rise">( Who we are ) · Serving Construction Since 2015</p>
+    <p class="m-text-5" data-8b-motion="rise"><span class="chapter m-text-8"><span class="chapter__num">02</span><span class="chapter__label">( About )</span></span>Laika Engineers and Contractors started in 2015 with a strong foundation of faith, superior construction techniques and commitment. We have been delivering excellence in the field of construction, specializing in executing projects across the commercial, industrial, residential, educational and infrastructure sectors.</p>
+    <p class="m-text" data-8b-motion="rise">Over the years, we have built a reputation for providing end-to-end construction solutions that combine technical expertise, innovation and timely execution. Our dedicated team ensures every project is delivered with the highest standards of quality, safety and sustainability.</p>
+    <p class="m-text" data-8b-motion="rise">At Laika Engineers and Contractors, we specialize in making each project a unique landmark through high precision and the highest quality of construction. Every project is an opportunity to contribute to progress, strengthen communities, and shape a better tomorrow.</p>
+
+    <!-- Key Statistics -->
+    <div class="stats__grid" data-8b-motion="rise">
+      <div class="stats__item">
+        <span class="stats__num">2015</span>
+        <span class="stats__label">Year of Establishment</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">30+</span>
+        <span class="stats__label">Projects Completed</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">15+</span>
+        <span class="stats__label">Professional Employees</span>
+      </div>
+      <div class="stats__item">
+        <span class="stats__num">02</span>
+        <span class="stats__label">Business Partners</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- services: sectors beside sticky photo frame (animation: scene:services-index) -->
 <section id="services" class="l-grid" data-8b-section="services" aria-labelledby="services-title">
   <div class="services__head">
-    <h2 id="services-title" class="m-text-3" data-8b-motion="rise">Five sectors, one standard of work</h2>
-    <p class="m-text-5"><span class="chapter m-text-8"><span class="chapter__num">02</span><span class="chapter__label">( Services )</span></span>We facilitate a variety of construction activities by applying high-tech solutions and machinery that meet the demands of industrial, commercial and individual establishments.</p>
+    <h2 id="services-title" class="m-text-3" data-8b-motion="rise">Construction Solutions</h2>
+    <p class="m-text-5"><span class="chapter m-text-8"><span class="chapter__num">03</span><span class="chapter__label">( Services )</span></span>We facilitate a variety of construction activities by applying high-tech solutions and machinery that meet the demands of various industrial, commercial, and individual establishments.</p>
+    <p class="m-text-8">Industrial Projects · Manufacturing Industry · Land Development · Residential Building · Defence Sector · Infrastructure Projects · Educational Building · Public Building</p>
   </div>
   <div class="services__frame">
-    <img src="/img/warehouse-2.jpg" width="1280" height="591" alt="A blue-roofed warehouse building built by Laika" loading="lazy">
-    <img src="/img/warehouse-3.jpg" width="1280" height="591" alt="A blue-roofed warehouse building built by Laika" loading="lazy">
-    <img src="/img/warehouse-1.jpg" width="591" height="1280" alt="A blue-roofed warehouse building built by Laika" loading="lazy">
-    <img src="/img/warehouse-4.jpg" width="1280" height="591" alt="A blue-roofed warehouse building built by Laika" loading="lazy">
-    <img src="/img/warehouse-2.jpg" width="1280" height="591" alt="A blue-roofed warehouse building built by Laika" loading="lazy">
+    <img src="/img/proj-res-alankapuri-building.jpg" alt="Commercial building Alankapuri" loading="lazy">
+    <img src="/img/proj-ind-filtrum-shed-1.jpg" alt="Filtrum shed extension work" loading="lazy">
+    <img src="/img/proj-res-narayan-baug-rcc-painting.jpg" alt="Narayanbaug RCC and painting work" loading="lazy">
+    <img src="/img/proj-ind-baramati-airport-runway.jpg" alt="Baramati airport runway work" loading="lazy">
   </div>
   <ul class="services__list">
     <li class="svc">
       <h3 class="m-text-7">Commercial</h3>
-      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/commercial">See commercial projects</a></p>
+      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/commercial">See commercial projects →</a></p>
     </li>
     <li class="svc">
       <h3 class="m-text-7">Industrial</h3>
-      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/industrial">See industrial projects</a></p>
+      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/industrial">See industrial projects →</a></p>
     </li>
     <li class="svc">
       <h3 class="m-text-7">Residential</h3>
-      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/residential">See residential projects</a></p>
+      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/residential">See residential projects →</a></p>
+    </li>
+    <li class="svc">
+      <h3 class="m-text-7">Infrastructure</h3>
+      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/infrastructure">See infrastructure projects →</a></p>
     </li>
     <li class="svc">
       <h3 class="m-text-7">Educational</h3>
     </li>
-    <li class="svc">
-      <h3 class="m-text-7">Infrastructure</h3>
-      <p class="svc__meta m-text-8"><a class="m-link" href="/projects/infrastructure">See infrastructure projects</a></p>
-    </li>
   </ul>
 </section>
 
-<!-- promise: one huge condensed word and three written statements: mission, vision, craft (animation: scene:promise-stack) -->
+<!-- features: salient features of our services -->
+<section id="features" data-8b-section="features" aria-labelledby="features-title">
+  <div class="features__head l-grid">
+    <h2 id="features-title" class="m-text-3" data-8b-motion="rise">Salient features of our services</h2>
+    <p class="features__intro m-text-5" data-8b-motion="rise"><span class="chapter m-text-8"><span class="chapter__num">04</span><span class="chapter__label">( Features )</span></span>Some salient features of our services.</p>
+  </div>
+  <div class="features__grid" data-8b-motion="rise">
+    <div class="features__card">
+      <span class="m-text-8 features__num">01</span>
+      <h3>Durable Construction</h3>
+    </div>
+    <div class="features__card">
+      <span class="m-text-8 features__num">02</span>
+      <h3>Quality Materials Used</h3>
+    </div>
+    <div class="features__card">
+      <span class="m-text-8 features__num">03</span>
+      <h3>Cost effective solution</h3>
+    </div>
+    <div class="features__card">
+      <span class="m-text-8 features__num">04</span>
+      <h3>State Of The Art Design</h3>
+    </div>
+    <div class="features__card">
+      <span class="m-text-8 features__num">05</span>
+      <h3>Expert Engineering Team</h3>
+    </div>
+    <div class="features__card">
+      <span class="m-text-8 features__num">06</span>
+      <h3>Timely Project Delivery</h3>
+    </div>
+  </div>
+</section>
+
+<!-- promise: mission, vision, craft (animation: scene:promise-stack) -->
 <section id="promise" data-8b-section="promise" aria-labelledby="promise-title">
   <div class="promise__type">
     <span class="promise__copy m-text-6" style="--len:5" aria-hidden="true">Solid</span>
@@ -281,12 +356,49 @@
     <h2 id="promise-title" class="promise__word m-text-6" style="--len:5">Solid</h2>
   </div>
   <div class="promise__body l-grid">
-    <p class="promise__intro m-text-5"><span class="chapter m-text-8"><span class="chapter__num">03</span><span class="chapter__label">( Promise )</span></span>Solid Foundations for a Better Future.</p>
+    <p class="promise__intro m-text-5"><span class="chapter m-text-8"><span class="chapter__num">05</span><span class="chapter__label">( Promise )</span></span>Solid Foundations for a Better Future.</p>
     <ul class="promise__list">
-      <li><span class="promise__rule" aria-hidden="true"></span><h3 class="m-text-7">Mission</h3><p class="m-text">To foster total design collaboration through simple, accessible tools, ensuring that project scope, materials and constructability are clear. We optimize costs using superior construction techniques and high-quality standards to meet owner requirements and build long-term relationships with our patrons.</p></li>
-      <li><span class="promise__rule" aria-hidden="true"></span><h3 class="m-text-7">Vision</h3><p class="m-text">To build relationships as strong as our structures, grounded in transparency, integrity and mutual success. We aim to build the infrastructure of tomorrow by creating resilient, energy-efficient spaces that enrich communities through continuous innovation and an unwavering commitment to quality.</p></li>
-      <li><span class="promise__rule" aria-hidden="true"></span><h3 class="m-text-7">Craft</h3><p class="m-text">Build the infrastructure of tomorrow that serves with continuous innovation and unwavering commitment to craft perfection with enduring quality.</p></li>
+      <li>
+        <span class="promise__rule" aria-hidden="true"></span>
+        <h3 class="m-text-7">Mission</h3>
+        <p class="m-text">To foster total design collaboration through simple, accessible tools—ensuring that project scope, materials, and constructability are clear. We optimize costs using superior construction techniques and high-quality standards to meet owner requirements and build long-term relationships with our patrons.</p>
+      </li>
+      <li>
+        <span class="promise__rule" aria-hidden="true"></span>
+        <h3 class="m-text-7">Vision</h3>
+        <p class="m-text">To build relationships as strong as our structures, grounded in transparency, integrity, and mutual success. We aim to build the infrastructure of tomorrow by creating resilient, energy-efficient spaces that enrich communities through continuous innovation and an unwavering commitment to quality.</p>
+      </li>
+      <li>
+        <span class="promise__rule" aria-hidden="true"></span>
+        <h3 class="m-text-7">Craft</h3>
+        <p class="m-text">Build the infrastructure of tomorrow that serves with continuous innovation and unwavering commitment to craft perfection with enduring quality.</p>
+      </li>
     </ul>
+  </div>
+</section>
+
+<!-- clients: our valued corporate, industrial & development partners -->
+<section id="clients" data-8b-section="clients" aria-labelledby="clients-title">
+  <div class="clients__head l-grid">
+    <h2 id="clients-title" class="m-text-3" data-8b-motion="rise">Our Clients</h2>
+    <p class="clients__intro m-text-5" data-8b-motion="rise"><span class="chapter m-text-8"><span class="chapter__num">06</span><span class="chapter__label">( Clients )</span></span>The companies we have worked with.</p>
+  </div>
+  <div class="clients__grid" data-8b-motion="rise">
+    <div class="clients__item"><img src="/img/gallery-1.jpg" alt="Filtrum logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-2.jpg" alt="Fleetguard logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-3.jpg" alt="M-Eenergy logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-4.jpg" alt="Sohum Udyog logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-5.jpg" alt="Optimix Engineers logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-6.jpg" alt="Nucleus World School logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-7.jpg" alt="Laigude Developers logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-8.jpg" alt="Kudale Patil Builders logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-9.jpg" alt="Raghoji Logixs logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-10.jpg" alt="IonFiltra logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-11.jpg" alt="Shree Venkatesh Group logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-12.jpg" alt="Chintan Builders logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-13.jpg" alt="Studio Insearch logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-14.jpg" alt="Kudale Properties logo" loading="lazy"></div>
+    <div class="clients__item"><img src="/img/gallery-15.jpg" alt="Chamundi Die Cast (P) Ltd. logo" loading="lazy"></div>
   </div>
 </section>
 
@@ -294,13 +406,13 @@
 <section id="projects" data-8b-section="projects" aria-labelledby="projects-title">
   <div class="projects__head l-grid">
     <h2 id="projects-title" class="m-text-3" data-8b-motion="rise">Projects undertaken</h2>
-    <p class="projects__intro m-text-5" data-8b-motion="rise"><span class="chapter m-text-8"><span class="chapter__num">04</span><span class="chapter__label">( Projects )</span></span>Industrial, residential, commercial and infrastructure work, category by category.</p>
+    <p class="projects__intro m-text-5" data-8b-motion="rise"><span class="chapter m-text-8"><span class="chapter__num">07</span><span class="chapter__label">( Projects )</span></span>We Build Projects That Last.</p>
   </div>
   <ol class="projects__list" data-8b-motion="rise">
-    <li><a href="/projects/industrial"><span class="projects__label m-text-8">( 6 projects )</span><span class="m-text-7">Industrial</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
-    <li><a href="/projects/residential"><span class="projects__label m-text-8">( 5 projects )</span><span class="m-text-7">Residential</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
-    <li><a href="/projects/commercial"><span class="projects__label m-text-8">( 3 projects )</span><span class="m-text-7">Commercial</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
-    <li><a href="/projects/infrastructure"><span class="projects__label m-text-8">( 5 projects )</span><span class="m-text-7">Infrastructure</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
+    <li><a href="/projects/industrial"><span class="projects__label m-text-8">( 01 )</span><span class="m-text-7">Industrial</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
+    <li><a href="/projects/residential"><span class="projects__label m-text-8">( 02 )</span><span class="m-text-7">Residential</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
+    <li><a href="/projects/commercial"><span class="projects__label m-text-8">( 03 )</span><span class="m-text-7">Commercial</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
+    <li><a href="/projects/infrastructure"><span class="projects__label m-text-8">( 04 )</span><span class="m-text-7">Infrastructure</span><span class="projects__arrow" aria-hidden="true">→</span></a></li>
   </ol>
 </section>
 </main>
@@ -308,11 +420,42 @@
 <footer id="footer" data-8b-section="footer">
   <a class="footer__top m-link m-text-2" href="#opening" data-8b-motion="rise">Back to 01 Practice ↑</a>
   <div class="footer__cols l-grid">
-    <div class="footer__col"><p class="m-text-7">Laika Engineers and Contractors</p><p class="m-text">Solid Foundations for a Better Future</p></div>
-    <div class="footer__col"><p class="m-text-4">Company</p><ul class="m-text"><li><a class="m-link" href="#services">Services</a></li><li><a class="m-link" href="/certifications">Certifications</a></li><li><a class="m-link" href="/team">Team</a></li></ul></div>
-    <div class="footer__col"><p class="m-text-4">Projects undertaken</p><ul class="m-text"><li><a class="m-link" href="/projects/industrial">Industrial</a></li><li><a class="m-link" href="/projects/residential">Residential</a></li><li><a class="m-link" href="/projects/commercial">Commercial</a></li><li><a class="m-link" href="/projects/infrastructure">Infrastructure</a></li></ul></div>
+    <div class="footer__col">
+      <p class="m-text-7">Laika Engineers and Contractors</p>
+      <p class="m-text">Solid Foundations for a Better Future</p>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-4">Company</p>
+      <ul class="m-text">
+        <li><a class="m-link" href="#services">Services</a></li>
+        <li><a class="m-link" href="/certifications">Certifications</a></li>
+        <li><a class="m-link" href="/team">Team</a></li>
+        <li><a class="m-link" href="/contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-4">Projects undertaken</p>
+      <ul class="m-text">
+        <li><a class="m-link" href="/projects/industrial">Industrial</a></li>
+        <li><a class="m-link" href="/projects/residential">Residential</a></li>
+        <li><a class="m-link" href="/projects/commercial">Commercial</a></li>
+        <li><a class="m-link" href="/projects/infrastructure">Infrastructure</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-4">Reg. Office</p>
+      <ul class="m-text">
+        <li>Rahi, Lagadmala, Dhayari, Near Lokmat Press, Sinhagad Road, Pune – 411041</li>
+        <li><a class="m-link" href="tel:+919049990369">+91 90499 90369</a> | <a class="m-link" href="tel:+918605050369">+91 86050 50369</a></li>
+        <li><a class="m-link" href="mailto:enquiry@aklengineering.com">enquiry@aklengineering.com</a></li>
+        <li>Office hours: Mon to Sat 10:30 – 17:30 (IST), Sun 10:30 – 14:30 (IST)</li>
+      </ul>
+    </div>
   </div>
-  <div class="footer__legal m-text-4"><p>Constructing structures with innovation.</p><p>© 2026 Laika Engineers and Contractors · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p></div>
+  <div class="footer__legal m-text-4">
+    <p>Constructing structures with innovation.</p>
+    <p>© 2026 Laika Engineers and Contractors · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
+  </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>

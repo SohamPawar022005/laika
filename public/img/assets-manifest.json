@@ -1,0 +1,345 @@
+{
+  "team": [
+    {
+      "name": "Er. Ajinkya Laigude",
+      "role": "Director",
+      "qual": "B.E Civil, M.E Structures",
+      "bio": "Experienced Structural Engineer & Project Manager with over 10 years of expertise in designing, managing, and executing civil projects. Licensed Structural Engineering Consultant (ISSE approved) with Pune Municipal Corporation and certified Valuer.",
+      "media_id": "d944df_dedd704d18cd4c41bfe3f957e8266843~mv2.jpg",
+      "filename": "team-ajinkya-laigude.jpg"
+    },
+    {
+      "name": "Er. Abhijit Kadam",
+      "role": "Senior Engineer",
+      "qual": "B.E Civil, M.E Structures",
+      "media_id": "d944df_12796844a3e14554b24039a7d65e7e82~mv2.jpg",
+      "filename": "team-abhijit-kadam.jpg"
+    },
+    {
+      "name": "Ar. Parag Pokale",
+      "role": "Architect",
+      "qual": "Architect",
+      "media_id": "d944df_fabd8d0c2457492a93c05982b3a78bd0~mv2.jpg",
+      "filename": "team-parag-pokale.jpg"
+    },
+    {
+      "name": "Mr. Kunal Mate",
+      "role": "Finance & Accounts",
+      "qual": "Finance & Accounts",
+      "media_id": "d944df_7179b1fdbf694f998e0858333b96198c~mv2.jpg",
+      "filename": "team-kunal-mate.jpg"
+    }
+  ],
+  "certs": [
+    {
+      "title": "Registration Certificate as Structural Engineer (Pune Municipal Corporation)",
+      "media_id": "d944df_c7dadb46e7db4b7aaca6127a82587726~mv2.jpg",
+      "filename": "cert-pmc-structural.jpg"
+    },
+    {
+      "title": "ISSE Membership Certificate \u2014 Indian Society of Structural Engineers",
+      "media_id": "d944df_82ce21b5cb1c4af09550b334e5db98e1~mv2.jpg",
+      "filename": "cert-isse-membership.jpg"
+    },
+    {
+      "title": "Valuer Registration Certificate \u2014 Insolvency & Bankruptcy Board / IOV",
+      "media_id": "d944df_2ffffd802aea43a2a396d538af2284b4~mv2.jpg",
+      "filename": "cert-valuer-registration.jpg"
+    },
+    {
+      "title": "Institution of Valuers Life Membership Certificate",
+      "media_id": "d944df_4008c13ab9c34ea19079f939a71bcc07~mv2.jpg",
+      "filename": "cert-iov-life-member.jpg"
+    },
+    {
+      "title": "Certificate of Competence / Professional License",
+      "media_id": "d944df_0366e80efbe04930be1e955331ae7eb9~mv2.jpg",
+      "filename": "cert-competence-license.jpg"
+    },
+    {
+      "title": "Structural Engineering Licence \u2014 PMC Engineering Services",
+      "media_id": "d944df_c202548475f8434c92a18860c44637da~mv2.jpg",
+      "filename": "cert-structural-license-pmc.jpg"
+    }
+  ],
+  "client_logos": [
+    {
+      "id": "1",
+      "media_id": "d944df_45e978d5939b427490fc9b13d7697901~mv2.png",
+      "filename": "client-1.png"
+    },
+    {
+      "id": "2",
+      "media_id": "d944df_6ec12fd1d07d4bfa9d7d9d19378f95b0~mv2.png",
+      "filename": "client-2.png"
+    },
+    {
+      "id": "3",
+      "media_id": "d944df_0455c4652bc541879a0dc9ee797f6530~mv2.png",
+      "filename": "client-3.png"
+    },
+    {
+      "id": "4",
+      "media_id": "d944df_71ffe336e24b4c7aac2319ea8fedf132~mv2.png",
+      "filename": "client-4.png"
+    },
+    {
+      "id": "5",
+      "media_id": "d944df_c2f32850e8904067999c3be18983d9c3~mv2.png",
+      "filename": "client-5.png"
+    },
+    {
+      "id": "6",
+      "media_id": "d944df_91414f54376a49d4a4bb992178129e21~mv2.png",
+      "filename": "client-6.png"
+    },
+    {
+      "id": "8",
+      "media_id": "d944df_091550bbaa2d46f49d36d3748a104305~mv2.png",
+      "filename": "client-8.png"
+    },
+    {
+      "id": "9",
+      "media_id": "d944df_4f9286f7542240ef9b1c0e134886670b~mv2.png",
+      "filename": "client-9.png"
+    },
+    {
+      "id": "10",
+      "media_id": "d944df_ff09d57d47214d99b1de948c267a14a7~mv2.png",
+      "filename": "client-10.png"
+    },
+    {
+      "id": "11",
+      "media_id": "d944df_c36ef90aafc244dab244e06a6782419e~mv2.png",
+      "filename": "client-11.png"
+    },
+    {
+      "id": "12",
+      "media_id": "d944df_d135eeab25ce4ccaa3f629853bdc03fe~mv2.png",
+      "filename": "client-12.png"
+    },
+    {
+      "id": "13",
+      "media_id": "d944df_db02103f0a1b4e8da13c757760d1987a~mv2.png",
+      "filename": "client-13.png"
+    },
+    {
+      "id": "15",
+      "media_id": "d944df_7fcac506e5754f2983d1da8729d02ba7~mv2.png",
+      "filename": "client-15.png"
+    },
+    {
+      "id": "16",
+      "media_id": "d944df_53b2db9ad92147c49838cd81e46b0bcd~mv2.png",
+      "filename": "client-16.png"
+    }
+  ],
+  "projects": [
+    {
+      "category": "industrial",
+      "title": "Alankapur Foundation Work",
+      "alt": "alankapur",
+      "media_id": "d944df_afc65f4766464b92a5e526985b339710~mv2.jpg",
+      "filename": "proj-ind-alankapur-foundation.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Boiler Foundation Work",
+      "alt": "boiler foundation",
+      "media_id": "d944df_2eee13df1fd94d7c88583c53d7b445e0~mv2.jpg",
+      "filename": "proj-ind-boiler-foundation.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "False Ceiling Work - Filtrum",
+      "alt": "Flaseceling filtrum",
+      "media_id": "d944df_471f86ddfa15419c802115dae0013a19~mv2.jpg",
+      "filename": "proj-ind-false-ceiling-filtrum.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Filtrum Shed Extension Work",
+      "alt": "FILTRUM SHED EXTENTION",
+      "media_id": "d944df_e946a58521164efdab7ada29d807c364~mv2.jpg",
+      "filename": "proj-ind-filtrum-shed-1.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Filtrum Shed Extension Work Phase 2",
+      "alt": "FILTRUM SHED EXTENTION",
+      "media_id": "d944df_fa2c9c8a75f44b39bcb31c00c607855b~mv2.jpg",
+      "filename": "proj-ind-filtrum-shed-2.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Filtrum Boiler Plant Shed",
+      "alt": "FILTRUM BOILER PLANT SHED",
+      "media_id": "d944df_c7f656f617af47609a0541551980e4e9~mv2.jpg",
+      "filename": "proj-ind-filtrum-boiler-plant-shed.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Felicita Baner Trimix & Waterproofing Work",
+      "alt": "FELICITA BANNER TRIMIX AND WATER PROFFING",
+      "media_id": "d944df_9475964527614938b996861177610326~mv2.jpg",
+      "filename": "proj-ind-felicita-trimix-waterproofing.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Coast Guard Shed Work, Ratnagiri",
+      "alt": "costguard shed ratanagiri",
+      "media_id": "d944df_6d986f3f1993433cbdea433cf0b2e3f2~mv2.jpg",
+      "filename": "proj-ind-coastguard-shed-ratnagiri.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Chudhe Trimix & Waterproofing Work, Bhugaon",
+      "alt": "CHUDHE TRIMIX BHUGAON",
+      "media_id": "d944df_89ce33832acc41909df3892eed1153c1~mv2.jpg",
+      "filename": "proj-ind-chudhe-trimix-bhugaon.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Gravent Chamundi Die Cast Ventilation Work, Tumkur",
+      "alt": "gravent chamundi die cast tumkur",
+      "media_id": "d944df_20079b202ea24b13b695b3bb0914dc7a~mv2.jpg",
+      "filename": "proj-ind-gravent-chamundi-tumkur.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Gravent Ventilation Work, Tumkur",
+      "alt": "gravent ventilation work Tumkur",
+      "media_id": "d944df_1fa09c3e2c914ad68cf2fbddca0dca14~mv2.jpeg",
+      "filename": "proj-ind-gravent-ventilation-tumkur.jpeg"
+    },
+    {
+      "category": "industrial",
+      "title": "Fleetguard Basement Breaking & Renewal Work",
+      "alt": "fleetguard basement breaking and renewal work",
+      "media_id": "d944df_5401d1c0871a42008cd56452962dd10e~mv2.jpg",
+      "filename": "proj-ind-fleetguard-basement-renewal.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Military Shed, Ratnagiri",
+      "alt": "MILITARY SHED RATANAGIRI",
+      "media_id": "d944df_448bb2a547c444e2a5e2bdfa99dde42e~mv2.jpg",
+      "filename": "proj-ind-military-shed-ratnagiri.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Trimix Road Work Development (Nana Patekar Farm House)",
+      "alt": "trimix road work development for Nana Patekar farm house",
+      "media_id": "d944df_7ada7391aa984461b77389f764cc03c3~mv2.jpg",
+      "filename": "proj-ind-trimix-road-development.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Sumpwell Work RCC",
+      "alt": "sumpwell work rcc",
+      "media_id": "d944df_a8b930fb474146a2951e25731098646a~mv2.jpg",
+      "filename": "proj-ind-sumpwell-rcc.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "RCC Basement Waterproofing Work",
+      "alt": "Basement",
+      "media_id": "d944df_c3b56d0533034be19defade868fb4faf~mv2.jpg",
+      "filename": "proj-ind-basement-waterproofing.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Industrial Shed & Road Development Work",
+      "alt": "Industrial shed",
+      "media_id": "d944df_6e0fecc426074457998ff3f1012ea1ca~mv2.jpg",
+      "filename": "proj-ind-industrial-shed-road.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Baramati Airport Runway Marking Work",
+      "alt": "Baramati airport runway marking",
+      "media_id": "d944df_1b5fb215dbf542fdb1836ca7310f34c7~mv2.jpg",
+      "filename": "proj-ind-baramati-airport-runway.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Trimix Work - ME Energy Markal",
+      "alt": "TRIMIX ME ENERGIES MARKAL",
+      "media_id": "d944df_7a2d1d66d277470cbba52f0bc8f7b8f4~mv2.jpg",
+      "filename": "proj-ind-me-energy-markal-1.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Trimix Industrial Flooring Work",
+      "alt": "TRIMIX WORK",
+      "media_id": "d944df_e1bfde691f734b70b2de459bcab3ec03~mv2.jpg",
+      "filename": "proj-ind-trimix-flooring.jpg"
+    },
+    {
+      "category": "industrial",
+      "title": "Trimix ME Energy Markal Plant Area",
+      "alt": "TRIMIX ME ENERGIES MARKAL (2)",
+      "media_id": "d944df_0d3304fbd89d47908680699efa2d3668~mv2.jpg",
+      "filename": "proj-ind-me-energy-markal-2.jpg"
+    },
+    {
+      "category": "residential",
+      "title": "Alankapuri Building Construction",
+      "alt": "AA",
+      "media_id": "d944df_44c11bcac5f040eba8e66244e261beed~mv2.jpg",
+      "filename": "proj-res-alankapuri-building.jpg"
+    },
+    {
+      "category": "residential",
+      "title": "Madhushree Building Construction",
+      "alt": "MM",
+      "media_id": "d944df_0bd3b0c8b8c84017bd4983967dbc2168~mv2.jpg",
+      "filename": "proj-res-madhushree-building.jpg"
+    },
+    {
+      "category": "residential",
+      "title": "Vasant Vihar Building Construction",
+      "alt": "VV",
+      "media_id": "d944df_c280c844603e4e58afc81c811382d7c3~mv2.jpg",
+      "filename": "proj-res-vasant-vihar-building.jpg"
+    },
+    {
+      "category": "residential",
+      "title": "Narayan Baug RCC & Painting Work",
+      "alt": "NARAYAN BAG RCC AND PAINTING",
+      "media_id": "d944df_62d238385946446c99236b1ade314b9a~mv2.jpg",
+      "filename": "proj-res-narayan-baug-rcc-painting.jpg"
+    },
+    {
+      "category": "residential",
+      "title": "Narayan Baug RCC Structural Work",
+      "alt": "NARAYAN BAG RCC",
+      "media_id": "d944df_9b9b6da00be14461a14abece995f4c4c~mv2.jpg",
+      "filename": "proj-res-narayan-baug-rcc.jpg"
+    },
+    {
+      "category": "residential",
+      "title": "Row House Work - Laigude Developers",
+      "alt": "Row house for Laigude developers",
+      "media_id": "d944df_36c7ec4547ea4c68986546f2216f616d~mv2.jpg",
+      "filename": "proj-res-row-house-laigude.jpg"
+    }
+  ],
+  "home_gallery": [
+    "gallery-1.jpg",
+    "gallery-2.jpg",
+    "gallery-3.jpg",
+    "gallery-4.jpg",
+    "gallery-5.jpg",
+    "gallery-6.jpg",
+    "gallery-7.jpg",
+    "gallery-8.jpg",
+    "gallery-9.jpg",
+    "gallery-10.jpg",
+    "gallery-11.jpg",
+    "gallery-12.jpg",
+    "gallery-13.jpg",
+    "gallery-14.jpg",
+    "gallery-15.jpg"
+  ]
+}
