@@ -121,10 +121,12 @@
     window.motionReady = Promise.all([firsts, tail]);
   };
 })();
+if (window.gsap && window.ScrollTrigger) {
 gsap.registerPlugin(ScrollTrigger);
 function refreshScroll() { ScrollTrigger.sort(); ScrollTrigger.refresh(); }
 gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
   const bar = document.querySelector('#nav .nav__bar');
+  if (!window.Lenis) return () => {};
   const lenis = window.lenis = new Lenis({ lerp: 0.09, anchors: { offset: -(bar ? bar.offsetHeight : 0) } });
   const tick = time => lenis.raf(time * 1000);
   lenis.on('scroll', ScrollTrigger.update);
@@ -167,6 +169,7 @@ Object.keys(effects).forEach(name => {
     }), { first: section.getBoundingClientRect().top < innerHeight, id });
   });
 });
+}
 
 (() => {
   const strip = document.getElementById('festival');
@@ -190,7 +193,7 @@ Object.keys(effects).forEach(name => {
   const wrap = document.createElement('div');
   wrap.className = 'wa';
   wrap.innerHTML = `
-    <section class="wa__panel" id="wa-panel" role="dialog" aria-label="Chat with Laika on WhatsApp" hidden>
+    <section class="wa__panel" id="wa-panel" role="dialog" aria-modal="true" aria-label="Chat with Laika on WhatsApp" hidden>
       <header class="wa__head">
         <span class="wa__pic"><img src="/img/team-ajinkya-laigude.jpg" width="52" height="52" alt=""><i class="wa__dot"></i></span>
         <div class="wa__who"><span class="wa__qual">B.E civil, M.E structures</span><strong>Er. Ajinkya Laigude</strong><span class="wa__status">I'm here to help!</span></div>
@@ -216,11 +219,27 @@ Object.keys(effects).forEach(name => {
   const set = open => {
     panel.hidden = !open;
     toggle.setAttribute('aria-expanded', String(open));
-    if (open) { wrap.querySelector('.wa__time').textContent = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); text.focus(); }
+    if (open) {
+      wrap.dataset.previousFocus = '';
+      wrap._previousFocus = document.activeElement;
+      wrap.querySelector('.wa__time').textContent = new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
+      text.focus();
+    } else if (wrap._previousFocus) {
+      wrap._previousFocus.focus();
+      wrap._previousFocus = null;
+    }
   };
   toggle.addEventListener('click', () => set(panel.hidden));
   wrap.querySelector('.wa__close').addEventListener('click', () => { set(false); toggle.focus(); });
-  wrap.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { set(false); toggle.focus(); } });
+  wrap.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !panel.hidden) { set(false); toggle.focus(); return; }
+    if (e.key !== 'Tab' || panel.hidden) return;
+    const controls = [...panel.querySelectorAll('button:not([disabled]), textarea, a[href]')].filter(control => !control.hidden);
+    if (!controls.length) return;
+    const first = controls[0], last = controls[controls.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
   wrap.querySelector('.wa__form').addEventListener('submit', e => {
     e.preventDefault();
     const msg = text.value.trim();
