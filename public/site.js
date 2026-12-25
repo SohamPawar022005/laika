@@ -2,7 +2,6 @@
   const root = document.getElementById('nav');
   const bar = root && root.querySelector('.nav__bar');
   if (!bar) return;
-  const num = bar.querySelector('.nav__num');
   const label = bar.querySelector('.nav__label');
   const index = root.querySelector('.index');
   const openButton = bar.querySelector('.nav__index');
@@ -13,9 +12,7 @@
     current = i;
     const chapter = sections[i] && sections[i].querySelector('.chapter');
     if (!chapter) return;
-    const n = chapter.querySelector('.chapter__num');
     const l = chapter.querySelector('.chapter__label');
-    if (n && num) num.textContent = n.textContent;
     if (l && label) label.textContent = l.textContent;
   };
   if ('IntersectionObserver' in window) {
