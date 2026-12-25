@@ -4,6 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   experimental: {
     agentFeedback: true,
+    agentUpgrade: "security",
   },
   async rewrites() {
     const pages = ["certifications", "contact", "team", "projects/industrial", "projects/residential", "projects/commercial", "projects/infrastructure"];
