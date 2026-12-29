@@ -25,7 +25,6 @@
 <link rel="stylesheet" href="/site.css">
 <style>
   .team-subtitle { font-size: clamp(20px, 2.5vw, 28px); font-weight: 500; color: var(--color-2); margin-bottom: 24px; }
-  .team-role { display: block; font-size: 14px; color: var(--color-5); font-weight: 500; margin-top: 2px; }
   .founders__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4vw, 56px); align-items: start; margin-bottom: 72px; }
   #page .founders__grid .director__spotlight { display: flex; flex-direction: column; width: 100%; min-width: 0; height: 100%; margin: 0; padding: clamp(18px, 2vw, 28px); border: 1px solid var(--color-4); background: var(--color-1); gap: 24px; }
   #page .founders__grid .director__photo { width: 100%; aspect-ratio: 4 / 5; }
@@ -34,9 +33,6 @@
   @media (max-width: 700px) {
     .founders__grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   }
-  #page .page__grid--team { width: 100%; max-width: 820px; margin-inline: auto; grid-template-columns: repeat(2, minmax(0, 360px)); justify-content: center; gap: 48px clamp(32px, 5vw, 64px); }
-  @media (max-width: 900px) { #page .page__grid--team { max-width: 760px; grid-template-columns: repeat(2, minmax(0, 360px)); gap: 32px; } }
-  @media (max-width: 560px) { #page .page__grid--team { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body class="subpage">
@@ -78,7 +74,7 @@
       <li><a href="/projects/infrastructure"><span class="index__num m-text-8">13</span><span class="m-text-3">Infrastructure</span></a></li>
       <li><a href="/contact"><span class="index__num m-text-8">14</span><span class="m-text-3">Contact</span></a></li>
     </ol>
-    <p class="index__foot m-text-8">( LaiKa Buildcon Pvt Ltd ) · Since 2015</p>
+    <p class="index__foot m-text-8">( LaiKa Buildcon Pvt Ltd ) · Since 2012</p>
   </div>
 </header>
 
@@ -132,21 +128,26 @@
     </div>
   </div>
 
-  <h2 class="team-subtitle" data-8b-motion="rise">Meet Our Leadership Team</h2>
-  <ul class="page__grid page__grid--team">
-    <li>
-      <figure>
-        <div class="person__photo" data-8b-motion="frame"><img src="/img/team-parag-pokale.jpg" alt="Ar. Parag Pokale" loading="lazy"></div>
-        <figcaption><span class="m-text-8">01</span><div><span class="m-text-7">Ar. Parag Pokale</span><span class="team-role">Architect</span></div></figcaption>
-      </figure>
-    </li>
-    <li>
-      <figure>
-        <div class="person__photo" data-8b-motion="frame"><img src="/img/team-kunal-mate.jpg" alt="Mr. Kunal Mate" loading="lazy"></div>
-        <figcaption><span class="m-text-8">02</span><div><span class="m-text-7">Mr. Kunal Mate</span><span class="team-role">Finance &amp; Accounts</span></div></figcaption>
-      </figure>
-    </li>
-  </ul>
+  <div class="founders__grid">
+    <div class="director__spotlight" data-8b-motion="rise">
+      <div class="director__photo" data-8b-motion="frame"><img src="/img/team-parag-pokale.jpg" alt="Ar. Parag Pokale" loading="lazy"></div>
+      <div class="director__content">
+        <div>
+          <h3 class="m-text-3" style="margin: 0 0 6px;">Ar. Parag Pokale</h3>
+          <span class="director__role">Architect</span>
+        </div>
+      </div>
+    </div>
+    <div class="director__spotlight" data-8b-motion="rise">
+      <div class="director__photo" data-8b-motion="frame"><img src="/img/team-kunal-mate.jpg" alt="Mr. Kunal Mate" loading="lazy"></div>
+      <div class="director__content">
+        <div>
+          <h3 class="m-text-3" style="margin: 0 0 6px;">Mr. Kunal Mate</h3>
+          <span class="director__role">Finance &amp; Accounts</span>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <div class="workforce__note" data-8b-motion="rise">
     <p>With associations and support of diligent professionals who have wide experience in their respective field of expertise includes civil engineer, electric engineers, draftsman and supervisors. Relying on our efficient workforce we have been capable of providing variety range of construction services to various application areas across the country. We consider each member of our team as equal as another. Every individual efforts is precious and collectively important for completing each projects.</p>
