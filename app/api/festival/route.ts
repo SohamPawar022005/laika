@@ -1,4 +1,4 @@
-import { connection } from "next/server";
+﻿import { connection } from "next/server";
 
 // Google's public Indian holiday calendar: updated by Google every year, so no dates are kept in this repo.
 const ICS = "https://calendar.google.com/calendar/ical/en.indian%23holiday%40group.v.calendar.google.com/public/basic.ics";
@@ -37,7 +37,7 @@ export async function GET() {
   if (!pick) return Response.json(null);
   const [, bg, fg] = TONES.find(([re]) => re.test(pick.name)) ?? [0, "#b8430a", "#ffffff"];
   const message = SOLEMN.test(pick.name)
-    ? `Today is ${pick.name}. — LaiKa Engineers and Contractors`
-    : `Happy ${pick.name}! Warm wishes from LaiKa Engineers and Contractors.`;
+    ? `Today is ${pick.name}. — LaiKa Buildcon Pvt Ltd`
+    : `Happy ${pick.name}! Warm wishes from LaiKa Buildcon Pvt Ltd.`;
   return Response.json({ name: pick.name, message, bg, fg }, { headers: { "Cache-Control": "public, max-age=1800" } });
 }

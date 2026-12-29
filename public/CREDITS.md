@@ -1,10 +1,10 @@
-# Credits
+﻿# Credits
 
 Third-party photos, fonts and libraries used by `index.html`.
 
 ## Photos
 
-All photos and certificates on this site belong to LaiKa Builcon. No Unsplash photos are used.
+All photos and certificates on this site belong to LaiKa Buildcon Pvt Ltd. No Unsplash photos are used.
 
 ## Fonts (SIL Open Font License 1.1)
 
