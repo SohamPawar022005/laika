@@ -193,7 +193,7 @@ Object.keys(effects).forEach(name => {
   const wrap = document.createElement('div');
   wrap.className = 'wa';
   wrap.innerHTML = `
-    <section class="wa__panel" id="wa-panel" role="dialog" aria-modal="true" aria-label="Chat with LaiKa on WhatsApp" hidden>
+    <section class="wa__panel" id="wa-panel" role="dialog" aria-modal="true" aria-label="Chat with LaiKa Builcon on WhatsApp" hidden>
       <header class="wa__head">
         <span class="wa__pic"><img src="/img/team-ajinkya-laigude.jpg" width="52" height="52" alt=""><i class="wa__dot"></i></span>
         <div class="wa__who"><span class="wa__qual">B.E civil, M.E structures</span><strong>Er. Ajinkya Laigude</strong><span class="wa__status">I'm here to help!</span></div>
