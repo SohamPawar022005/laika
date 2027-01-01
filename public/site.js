@@ -43,6 +43,7 @@
     if (y < 120 || travel < -32) bar.classList.remove('is-hidden');
     else if (travel > 32) bar.classList.add('is-hidden');
   }, { passive: true });
+  if (openButton && openButton.tagName === 'A') return;
   if (!index || !openButton || !closeButton) return;
   const open = () => {
     index.hidden = false;
