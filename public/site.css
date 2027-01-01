@@ -353,7 +353,7 @@ select.m-field__input { appearance: none; background-image: linear-gradient(45de
 @media (max-width: 560px) { #page .contact__details { grid-template-columns: minmax(0, 1fr); gap: 4px; } #page .contact__details dd { margin-bottom: 16px; } }
 #page .team-subtitle { font-size: clamp(24px, 3vw, 36px); font-weight: 400; letter-spacing: -0.03em; margin: 0 0 28px; }
 #services .services__head > p.m-text-8 { max-width: 34em; }
-#services .services__intro { font-weight: 400; }
+#services .services__intro { font-weight: normal; }
 #services .services__categories { max-width: 34em; font-weight: 700; }
 
 /* Projects and feature lists use clear bullet presentation without category rules. */
